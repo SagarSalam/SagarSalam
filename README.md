@@ -11,6 +11,54 @@ I build autonomous systems that eliminate manual work and connect fragmented ser
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sagar_salaam?hvrq=MWM4N202YjAxMW1seg==)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sagarsalam531@gmail.com)
 
+## GitHub Overview
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SagarSalam&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true">
+  <img alt="Sagar Salam's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SagarSalam&show_icons=true&theme=default&hide_border=true&include_all_commits=true">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarSalam&layout=compact&theme=github_dark&hide_border=true">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarSalam&layout=compact&theme=default&hide_border=true">
+</picture>
+
+## Languages & Tools
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![XML](https://img.shields.io/badge/XML-0060AC?style=flat-square&logo=xml&logoColor=white)
+
+**AI & Automation**  
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+**Frameworks, libraries & platforms**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Room](https://img.shields.io/badge/Room-4285F4?style=flat-square&logo=android&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Glide](https://img.shields.io/badge/Glide-18BED4?style=flat-square&logo=android&logoColor=white)
+
+**Developer tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+
 ## Professional Summary
 
 Accomplished n8n Automation Developer focused on orchestrating complex, multi-node workflows, writing custom JavaScript processing blocks, and turning API endpoints into secure data pipelines. Experienced in building AI solutions for live content networks, intelligent multi-agent chat, social media automation, and customer support ticketing. I prioritize reliable, low-maintenance workflows that solve real business bottlenecks and reduce manual overhead.
@@ -97,15 +145,3 @@ The Islamia University of Bahawalpur, Punjab, Pakistan
 - Machine Learning Basics | Coursera
 - Diploma in Information Technology | Academy
 - Practical Python for Beginners | Udemy
-
-## GitHub Overview
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SagarSalam&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true">
-  <img alt="Sagar Salam's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SagarSalam&show_icons=true&theme=default&hide_border=true&include_all_commits=true">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarSalam&layout=compact&theme=github_dark&hide_border=true">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarSalam&layout=compact&theme=default&hide_border=true">
-</picture>
